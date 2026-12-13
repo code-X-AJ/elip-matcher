@@ -7,6 +7,7 @@ import time
 from html.parser import HTMLParser
 from pathlib import Path
 import random
+from collections import Counter
 
 import requests
 
@@ -217,7 +218,6 @@ def main() -> None:
     print(f"\nTotal: {len(rows)} postings saved to {OUT_FILE}")
     print(f"India or remote locations: {india_or_remote}")
 
-    from collections import Counter
     print(Counter(r["type"] for r in rows))
 
 if __name__ == "__main__":

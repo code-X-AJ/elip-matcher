@@ -27,3 +27,4 @@ CREATE TABLE IF NOT EXISTS profiles (
   embedding    vector(384),
   created_at   TIMESTAMPTZ DEFAULT now()
 );
+

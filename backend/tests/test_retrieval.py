@@ -50,3 +50,10 @@ def test_india_pattern_does_not_match_indiana() -> None:
         assert "indiana" not in (r["matched_location"] or "").lower(), r["title"]
         assert re.search(r"\bindia\b", r["matched_location"] or "", re.IGNORECASE) \
             or (r["matched_location"] or "").strip().lower() in {"remote", "anywhere"}
+            
+            
+def test_dedupe_removes_repeated_company_titles() -> None:
+    prof = Profile(query_text="forward deployed engineer", location="india")
+    keys = [(r["company"], r["title"].lower()) for r in search(prof, limit=300)]
+    assert len(keys) == len(set(keys))
+    assert len(search(prof, limit=300, dedupe=False)) >= len(keys)

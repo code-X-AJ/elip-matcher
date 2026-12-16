@@ -1,0 +1,142 @@
+[
+  {
+    "id": "p01_senior_backend_ic",
+    "wants_text": "Senior backend engineer who stays hands-on, building APIs and distributed systems",
+    "location": "Bengaluru",
+    "never_terms": ["manager", "sales"],
+    "exclude_levels": []
+  },
+  {
+    "id": "p02_applied_ml",
+    "wants_text": "Applied machine learning or LLM engineering, shipping AI features to production",
+    "location": "India",
+    "never_terms": ["sales"],
+    "exclude_levels": []
+  },
+  {
+    "id": "p03_platform_sre",
+    "wants_text": "Platform or site reliability engineering, improving infrastructure and developer tooling",
+    "location": "Bengaluru",
+    "never_terms": ["sales", "recruiter"],
+    "exclude_levels": ["internship"]
+  },
+  {
+    "id": "p04_security_engineer",
+    "wants_text": "I want to work in application security or product security, finding vulnerabilities and helping engineering teams build secure software.",
+    "location": "Bengaluru",
+    "never_terms": ["sales", "customer support"],
+    "exclude_levels": ["internship"]
+  },
+  {
+    "id": "p05_qa_automation",
+    "wants_text": "Looking for a QA automation or software test engineer role where I can build automation frameworks and improve testing processes.",
+    "location": "Pune",
+    "never_terms": ["manual testing only", "on-call"],
+    "exclude_levels": []
+  },
+  {
+    "id": "p06_product_engineer",
+    "wants_text": "I enjoy building user-facing products, working across frontend and backend, and collaborating with product and design teams.",
+    "location": "Hyderabad",
+    "never_terms": ["people management", "sales"],
+    "exclude_levels": []
+  },
+  {
+    "id": "p07_forward_deployed",
+    "wants_text": "I want a forward deployed engineer or solutions engineer role where I can build technical solutions for customers using APIs, Python and AI.",
+    "location": "India",
+    "never_terms": ["pure sales", "recruiter"],
+    "exclude_levels": ["internship"]
+  },
+  {
+    "id": "p08_data_engineering",
+    "wants_text": "Something involving data, pipelines, databases or analytics engineering. I like coding but don't want a very senior role.",
+    "location": "Bengaluru",
+    "never_terms": ["people management"],
+    "exclude_levels": ["senior"]
+  },
+  {
+    "id": "p09_python_backend",
+    "wants_text": "Python backend developer building APIs and services with FastAPI or Django, preferably working on a real product.",
+    "location": "Hyderabad",
+    "never_terms": ["customer support", "sales"],
+    "exclude_levels": ["internship"]
+  },
+  {
+    "id": "p10_ai_ml_entry",
+    "wants_text": "Early-career AI or machine learning engineer. I want practical experience building ML applications and integrating LLMs into products.",
+    "location": "India",
+    "never_terms": ["sales"],
+    "exclude_levels": ["senior", "mid"]
+  },
+  {
+    "id": "p11_devops_cloud",
+    "wants_text": "Cloud infrastructure or DevOps engineering, working with AWS, Docker, Kubernetes and CI/CD pipelines.",
+    "location": "Pune",
+    "never_terms": ["customer support", "consulting"],
+    "exclude_levels": []
+  },
+  {
+    "id": "p12_technical_support",
+    "wants_text": "Technical support engineering for developer tools or software products. I enjoy debugging complex technical issues and helping developers solve them.",
+    "location": "Noida",
+    "never_terms": ["sales", "recruiter"],
+    "exclude_levels": []
+  },
+  {
+    "id": "p13_fullstack_general",
+    "wants_text": "I'm looking for software development work, preferably full-stack or backend. I am flexible about the exact technology as long as there is meaningful coding.",
+    "location": "India",
+    "never_terms": ["pure sales", "people management"],
+    "exclude_levels": ["senior"]
+  },
+  {
+    "id": "p14_technical_product",
+    "wants_text": "I want to work on technical product development, product strategy or product management for developer-focused software. I enjoy understanding users and translating problems into features.",
+    "location": "Bengaluru",
+    "never_terms": ["customer support", "on-call"],
+    "exclude_levels": []
+  },
+  {
+    "id": "p15_generalist_tech",
+    "wants_text": "I like technology and solving problems but I'm still figuring out whether I prefer backend, data or AI. Looking for something hands-on where I can learn.",
+    "location": "India",
+    "never_terms": ["sales", "people management"],
+    "exclude_levels": ["senior"]
+  },
+  {
+    "id": "p16_backend_distributed",
+    "wants_text": "Staff-level backend or infrastructure engineering focused on distributed systems, high-scale services, reliability and architecture. I want to remain an individual contributor.",
+    "location": "Bengaluru",
+    "never_terms": ["people management", "recruiter"],
+    "exclude_levels": ["internship", "entry"]
+  },
+  {
+    "id": "p17_frontend_engineer",
+    "wants_text": "Frontend engineering with React and modern JavaScript. I want to build polished, performant interfaces and work closely with designers and backend engineers.",
+    "location": "Delhi-NCR",
+    "never_terms": ["sales", "on-call"],
+    "exclude_levels": []
+  },
+  {
+    "id": "p18_security_generalist",
+    "wants_text": "I'd like something in cybersecurity or software security. I'm open to different types of security engineering as long as it's technical and hands-on.",
+    "location": "India",
+    "never_terms": ["customer support", "sales"],
+    "exclude_levels": ["senior"]
+  },
+  {
+    "id": "p19_sre_reliability",
+    "wants_text": "Site reliability or production engineering focused on monitoring, incident prevention, automation and system reliability. I prefer building improvements over being on call constantly.",
+    "location": "Hyderabad",
+    "never_terms": ["on-call", "customer support"],
+    "exclude_levels": []
+  },
+  {
+    "id": "p20_ai_product_generalist",
+    "wants_text": "I'm interested in AI products, automation and software engineering. Not necessarily research — I'd rather build useful things with AI and work on real product problems.",
+    "location": "Remote",
+    "never_terms": ["pure sales", "consulting"],
+    "exclude_levels": ["senior"]
+  }
+]

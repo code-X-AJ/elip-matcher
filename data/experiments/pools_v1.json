@@ -1,0 +1,1655 @@
+{
+  "pool_size": 15,
+  "profiles": [
+    {
+      "id": "p01_senior_backend_ic",
+      "form": {
+        "wants_text": "Senior backend engineer who stays hands-on, building APIs and distributed systems",
+        "location": "Bengaluru",
+        "never_terms": [
+          "manager",
+          "sales"
+        ],
+        "exclude_levels": []
+      },
+      "cands": [
+        {
+          "id": 112,
+          "title": "Senior Fullstack Engineer (Java Heavy + Front End)",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8239244",
+          "matched_location": "Bengaluru",
+          "similarity": 0.7139219386670713
+        },
+        {
+          "id": 263,
+          "title": "Senior Software Engineer - Fullstack",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203481",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6808697581291199
+        },
+        {
+          "id": 249,
+          "title": "Senior Staff Software Engineer - Backend",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6803422355243928
+        },
+        {
+          "id": 101,
+          "title": "Senior Software Engineer",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432329",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6789414882659912
+        },
+        {
+          "id": 232,
+          "title": "Senior Staff Software Engineer (Backend)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6741208032297621
+        },
+        {
+          "id": 227,
+          "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6707077622413635
+        },
+        {
+          "id": 230,
+          "title": "Senior Technical Solutions Engineer (Platform)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8041698002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6692377924919128
+        },
+        {
+          "id": 244,
+          "title": "Senior Technical Solutions Engineer (Platform)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845320002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.666980524867193
+        },
+        {
+          "id": 109,
+          "title": "Senior Software Engineer – Tooling & Platform (Terraform)",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7765038",
+          "matched_location": "Bengaluru",
+          "similarity": 0.666702767211035
+        },
+        {
+          "id": 264,
+          "title": "Senior Software Engineer, Customer Dev Tools (Auth0)",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8113501",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6640039086341858
+        },
+        {
+          "id": 259,
+          "title": "Senior Software Engineer II ",
+          "company": "samsara",
+          "location": "Bengaluru - BLR1",
+          "rough_level": "senior",
+          "url": "https://www.samsara.com/company/careers/roles/7266569?gh_jid=7266569",
+          "matched_location": "Bengaluru - BLR1",
+          "similarity": 0.6620509825914525
+        },
+        {
+          "id": 271,
+          "title": "Senior Software Engineer - Java Developer",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7529446",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6552676763971056
+        },
+        {
+          "id": 268,
+          "title": "Staff Software Engineer, Lifecycle Management",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236530",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6535571813583374
+        },
+        {
+          "id": 21,
+          "title": "Software Development Engineer III DevOps",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.6534421443939209
+        },
+        {
+          "id": 275,
+          "title": "Principal Software Engineer",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7781674",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6482759714126587
+        }
+      ]
+    },
+    {
+      "id": "p02_applied_ml",
+      "form": {
+        "wants_text": "Applied machine learning or LLM engineering, shipping AI features to production",
+        "location": "India",
+        "never_terms": [
+          "sales"
+        ],
+        "exclude_levels": []
+      },
+      "cands": [
+        {
+          "id": 248,
+          "title": "Evergreen - AI Engineer, AI FDE",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7441989931941646
+        },
+        {
+          "id": 79,
+          "title": "Machine Learning Engineer (L3)",
+          "company": "twilio",
+          "location": "Remote - India",
+          "rough_level": "mid",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+          "matched_location": "Remote - India",
+          "similarity": 0.7182657718658447
+        },
+        {
+          "id": 237,
+          "title": "Staff Software Engineer- Databricks AI",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7163858413696289
+        },
+        {
+          "id": 246,
+          "title": "Evergreen - AI Engineer, AI FDE",
+          "company": "databricks",
+          "location": "Mumbai, India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+          "matched_location": "Mumbai, India",
+          "similarity": 0.7086684703826904
+        },
+        {
+          "id": 84,
+          "title": "Staff Machine Learning Engineer (L4)",
+          "company": "twilio",
+          "location": "Remote - India",
+          "rough_level": "senior",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
+          "matched_location": "Remote - India",
+          "similarity": 0.70820327352266
+        },
+        {
+          "id": 241,
+          "title": "Senior ML & AI Technical Solutions Engineer ",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845325002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7069894286092948
+        },
+        {
+          "id": 82,
+          "title": "Principal, Machine Learning Engineer (L5)",
+          "company": "twilio",
+          "location": "Remote - India",
+          "rough_level": "senior",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/8258597",
+          "matched_location": "Remote - India",
+          "similarity": 0.6991183757781982
+        },
+        {
+          "id": 191,
+          "title": "Machine Learning Engineer II - Backend",
+          "company": "inmobi",
+          "location": "Bengaluru",
+          "rough_level": "mid",
+          "url": "https://job-boards.greenhouse.io/inmobi/jobs/6898755",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6716312365751733
+        },
+        {
+          "id": 141,
+          "title": "Product Management - AI Payments",
+          "company": "paytm",
+          "location": "Noida, Uttar Pradesh",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/paytm/e09a1fc4-47e2-4c49-b17e-6993b958d6ef",
+          "matched_location": "Noida, Uttar Pradesh",
+          "similarity": 0.6704592704772949
+        },
+        {
+          "id": 224,
+          "title": "Forward Deployed Engineer (FDE) ",
+          "company": "databricks",
+          "location": "Remote - India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+          "matched_location": "Remote - India",
+          "similarity": 0.6616493069142528
+        },
+        {
+          "id": 214,
+          "title": "Staff Engineer",
+          "company": "mongodb",
+          "location": "Gurugram",
+          "rough_level": "senior",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8206794",
+          "matched_location": "Gurugram",
+          "similarity": 0.6594340801239014
+        },
+        {
+          "id": 205,
+          "title": "Senior Software Engineer, AI Framework Integrations",
+          "company": "mongodb",
+          "location": "Gurugram",
+          "rough_level": "senior",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8107301",
+          "matched_location": "Gurugram",
+          "similarity": 0.6592478359193912
+        },
+        {
+          "id": 39,
+          "title": "Automation Lead Engineer",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/meesho/e76198e4-cf6f-44c4-94bc-5cddca50ecf2",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.6583676338195801
+        },
+        {
+          "id": 213,
+          "title": "Senior Software Engineer, AI Builder Experience (ABX)",
+          "company": "mongodb",
+          "location": "Gurugram",
+          "rough_level": "senior",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8106099",
+          "matched_location": "Gurugram",
+          "similarity": 0.6563770975841834
+        },
+        {
+          "id": 212,
+          "title": "Senior Engineer - Enterprise Architecture",
+          "company": "mongodb",
+          "location": "Gurugram",
+          "rough_level": "senior",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8221293",
+          "matched_location": "Gurugram",
+          "similarity": 0.6507530808448792
+        }
+      ]
+    },
+    {
+      "id": "p03_platform_sre",
+      "form": {
+        "wants_text": "Platform or site reliability engineering, improving infrastructure and developer tooling",
+        "location": "Bengaluru",
+        "never_terms": [
+          "sales",
+          "recruiter"
+        ],
+        "exclude_levels": [
+          "internship"
+        ]
+      },
+      "cands": [
+        {
+          "id": 279,
+          "title": "Senior Site Reliability Engineer",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242984",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7555600696134485
+        },
+        {
+          "id": 107,
+          "title": "Senior Site Reliability Engineer",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260950",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7468404324745888
+        },
+        {
+          "id": 88,
+          "title": "Manager, Site Reliability Engineer",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "mid",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432323",
+          "matched_location": "Bengaluru",
+          "similarity": 0.7316577754428655
+        },
+        {
+          "id": 261,
+          "title": "Manager, Site Reliability Engineer",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7247309",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7299891275173959
+        },
+        {
+          "id": 165,
+          "title": "Staff Platform Engineer",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/hevodata/272ae17d-2b06-4b62-b596-e3687b0f744d",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.7186008859514674
+        },
+        {
+          "id": 109,
+          "title": "Senior Software Engineer – Tooling & Platform (Terraform)",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7765038",
+          "matched_location": "Bengaluru",
+          "similarity": 0.7176316121063695
+        },
+        {
+          "id": 250,
+          "title": "Staff Technical Solutions Engineer (Platform)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845334002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7075987210752105
+        },
+        {
+          "id": 113,
+          "title": "Staff Software Engineer",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
+          "matched_location": "Bengaluru",
+          "similarity": 0.7070568974580242
+        },
+        {
+          "id": 244,
+          "title": "Senior Technical Solutions Engineer (Platform)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845320002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7053122310247381
+        },
+        {
+          "id": 106,
+          "title": "Staff Site Reliability Engineer",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242975",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.705067473347935
+        },
+        {
+          "id": 230,
+          "title": "Senior Technical Solutions Engineer (Platform)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8041698002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7020784794045414
+        },
+        {
+          "id": 37,
+          "title": "Engineering Manager- Platform",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/meesho/c428c9f1-d06c-47a3-aa61-7bd445401816",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.6929049857968109
+        },
+        {
+          "id": 236,
+          "title": "Software Engineer (Infrastructure)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6904371175039701
+        },
+        {
+          "id": 21,
+          "title": "Software Development Engineer III DevOps",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.6895436829600535
+        },
+        {
+          "id": 85,
+          "title": "Staff SRE for K8s Platform Team (AWS, Kubernetes, Platform Creation, Helm, Karpenter, Istio)",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8102369",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6831621309325538
+        }
+      ]
+    },
+    {
+      "id": "p04_security_engineer",
+      "form": {
+        "wants_text": "I want to work in application security or product security, finding vulnerabilities and helping engineering teams build secure software.",
+        "location": "Bengaluru",
+        "never_terms": [
+          "sales",
+          "customer support"
+        ],
+        "exclude_levels": [
+          "internship"
+        ]
+      },
+      "cands": [
+        {
+          "id": 27,
+          "title": "Security Engineer IV",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/meesho/f4e2e8e1-6863-4fe0-85fb-7840189cad3f",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.7037988238694399
+        },
+        {
+          "id": 103,
+          "title": "Staff Software Engineer - Advanced Threat Protection",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242386",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6793922163142784
+        },
+        {
+          "id": 111,
+          "title": "Staff Software Engineer - Windows",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8007091",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6770797564339794
+        },
+        {
+          "id": 276,
+          "title": "Manager, Customer Identity, Security Engineering",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8312605",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6764507486551565
+        },
+        {
+          "id": 97,
+          "title": "Engineering Manager  ",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395428",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6756410196041465
+        },
+        {
+          "id": 89,
+          "title": "Staff Product Designer ",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351641",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6756375222638222
+        },
+        {
+          "id": 274,
+          "title": "Staff DevSecOps Engineer, Enterprise Technology",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8130056",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6753086641246888
+        },
+        {
+          "id": 113,
+          "title": "Staff Software Engineer",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6700598198139787
+        },
+        {
+          "id": 99,
+          "title": "Staff Software Engineer",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8345801",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6699369150437775
+        },
+        {
+          "id": 269,
+          "title": "Staff Software Engineer - Authentication",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443645",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6696913636098667
+        },
+        {
+          "id": 90,
+          "title": "Staff Engineer - Fullstack",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7593555",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6679518618641064
+        },
+        {
+          "id": 24,
+          "title": "Security Engineer III - Infra Security",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/meesho/9b5a5436-cdc3-4bcd-8e5e-b7294af185d5",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.6678328116039758
+        },
+        {
+          "id": 94,
+          "title": "Senior Product Designer",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979",
+          "matched_location": "Bengaluru",
+          "similarity": 0.665523131756597
+        },
+        {
+          "id": 108,
+          "title": "Senior Software Engineer - Advanced Threat Protection",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242443",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6618216642460243
+        },
+        {
+          "id": 283,
+          "title": "Staff Software Engineer",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450545",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6613741324693999
+        }
+      ]
+    },
+    {
+      "id": "p07_forward_deployed",
+      "form": {
+        "wants_text": "I want a forward deployed engineer or solutions engineer role where I can build technical solutions for customers using APIs, Python and AI.",
+        "location": "India",
+        "never_terms": [
+          "pure sales",
+          "recruiter"
+        ],
+        "exclude_levels": [
+          "internship"
+        ]
+      },
+      "cands": [
+        {
+          "id": 224,
+          "title": "Forward Deployed Engineer (FDE) ",
+          "company": "databricks",
+          "location": "Remote - India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+          "matched_location": "Remote - India",
+          "similarity": 0.7546437079139104
+        },
+        {
+          "id": 243,
+          "title": "Senior Forward Deployed Engineer (Sr FDE)",
+          "company": "databricks",
+          "location": "Remote - India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876680002",
+          "matched_location": "Remote - India",
+          "similarity": 0.7421308313530202
+        },
+        {
+          "id": 245,
+          "title": "Staff Forward Deployed Engineer",
+          "company": "databricks",
+          "location": "Remote - India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
+          "matched_location": "Remote - India",
+          "similarity": 0.7262811227869331
+        },
+        {
+          "id": 233,
+          "title": "Senior Solutions Engineer",
+          "company": "databricks",
+          "location": "Delhi, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972004002",
+          "matched_location": "Delhi, India",
+          "similarity": 0.7261476679952356
+        },
+        {
+          "id": 129,
+          "title": "AI Product Engineer",
+          "company": "mindtickle",
+          "location": "Pune, Maharashtra",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/mindtickle/864ac315-d7c5-4cd5-ab44-0e33d08f48f1",
+          "matched_location": "Pune, Maharashtra",
+          "similarity": 0.723678562202625
+        },
+        {
+          "id": 226,
+          "title": "Manager/Sr. Manager, AI Forward Deployed Engineering",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630019002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7214237451553396
+        },
+        {
+          "id": 240,
+          "title": "Senior Solutions Engineer",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918882002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7210784720731706
+        },
+        {
+          "id": 241,
+          "title": "Senior ML & AI Technical Solutions Engineer ",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845325002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7143966938735068
+        },
+        {
+          "id": 238,
+          "title": "Senior Solutions Engineer",
+          "company": "databricks",
+          "location": "Mumbai, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972003002",
+          "matched_location": "Mumbai, India",
+          "similarity": 0.7125502016380397
+        },
+        {
+          "id": 246,
+          "title": "Evergreen - AI Engineer, AI FDE",
+          "company": "databricks",
+          "location": "Mumbai, India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+          "matched_location": "Mumbai, India",
+          "similarity": 0.7114260964735701
+        },
+        {
+          "id": 84,
+          "title": "Staff Machine Learning Engineer (L4)",
+          "company": "twilio",
+          "location": "Remote - India",
+          "rough_level": "senior",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
+          "matched_location": "Remote - India",
+          "similarity": 0.7108435975499633
+        },
+        {
+          "id": 229,
+          "title": "Specialist Solutions Architect - AI/ML",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7098342180252125
+        },
+        {
+          "id": 80,
+          "title": "Technical Support Engineer 2",
+          "company": "twilio",
+          "location": "Remote - India",
+          "rough_level": "mid",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
+          "matched_location": "Remote - India",
+          "similarity": 0.7072007234572946
+        },
+        {
+          "id": 230,
+          "title": "Senior Technical Solutions Engineer (Platform)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8041698002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7060542877880176
+        },
+        {
+          "id": 244,
+          "title": "Senior Technical Solutions Engineer (Platform)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845320002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.7057971744001782
+        }
+      ]
+    },
+    {
+      "id": "p08_data_engineering",
+      "form": {
+        "wants_text": "Something involving data, pipelines, databases or analytics engineering. I like coding but don't want a very senior role.",
+        "location": "Bengaluru",
+        "never_terms": [
+          "people management"
+        ],
+        "exclude_levels": [
+          "senior"
+        ]
+      },
+      "cands": [
+        {
+          "id": 166,
+          "title": "Solutions Engineer",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/hevodata/ee02ca24-94ec-415b-ab36-7dec4d62099b",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6894486135573034
+        },
+        {
+          "id": 171,
+          "title": "Customer Data engineer",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/hevodata/ac91f4b5-76a8-45a3-bed2-41859dc64d17",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6647053560790219
+        },
+        {
+          "id": 55,
+          "title": "Software Engineer, Stripe Data Pipeline",
+          "company": "stripe",
+          "location": "Bangalore",
+          "rough_level": "mid",
+          "url": "https://stripe.com/jobs/search?gh_jid=8209970",
+          "matched_location": "Bangalore",
+          "similarity": 0.6520015001296997
+        },
+        {
+          "id": 62,
+          "title": "Data Insights Specialist",
+          "company": "stripe",
+          "location": "Bangalore ",
+          "rough_level": "mid",
+          "url": "https://stripe.com/jobs/search?gh_jid=8352145",
+          "matched_location": "Bangalore",
+          "similarity": 0.6517694411552665
+        },
+        {
+          "id": 236,
+          "title": "Software Engineer (Infrastructure)",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6390038919151992
+        },
+        {
+          "id": 176,
+          "title": "Associate SDE",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "entry",
+          "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6316872835159302
+        },
+        {
+          "id": 68,
+          "title": "Software Engineer, Core Technology",
+          "company": "stripe",
+          "location": "Bangalore",
+          "rough_level": "mid",
+          "url": "https://stripe.com/jobs/search?gh_jid=7618977",
+          "matched_location": "Bangalore",
+          "similarity": 0.6288576126098633
+        },
+        {
+          "id": 206,
+          "title": "Technical Services Engineer (Weekend working)",
+          "company": "mongodb",
+          "location": "Bengaluru",
+          "rough_level": "mid",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8205430",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6228001117706299
+        },
+        {
+          "id": 40,
+          "title": "Data Scientist III",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/meesho/489fe662-5d28-4305-953e-91ee21e8538c",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.6213857161172809
+        },
+        {
+          "id": 161,
+          "title": "SDE I",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "entry",
+          "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6179003899663805
+        },
+        {
+          "id": 64,
+          "title": "Software Engineer, Financial Business Insights",
+          "company": "stripe",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://stripe.com/jobs/search?gh_jid=7543868",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6177985299945765
+        },
+        {
+          "id": 47,
+          "title": "Enterprise Applications Developer, Enterprise AI",
+          "company": "gitlab",
+          "location": "Bangalore, India",
+          "rough_level": "mid",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6172240376472473
+        },
+        {
+          "id": 49,
+          "title": "Quality Assurance Engineer",
+          "company": "gitlab",
+          "location": "Bangalore, India",
+          "rough_level": "mid",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6143757930770054
+        },
+        {
+          "id": 203,
+          "title": "Technical Services Engineer",
+          "company": "mongodb",
+          "location": "Bengaluru",
+          "rough_level": "mid",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613",
+          "matched_location": "Bengaluru",
+          "similarity": 0.611327969352725
+        },
+        {
+          "id": 248,
+          "title": "Evergreen - AI Engineer, AI FDE",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6111380689657896
+        }
+      ]
+    },
+    {
+      "id": "p13_fullstack_general",
+      "form": {
+        "wants_text": "I'm looking for software development work, preferably full-stack or backend. I am flexible about the exact technology as long as there is meaningful coding.",
+        "location": "India",
+        "never_terms": [
+          "pure sales",
+          "people management"
+        ],
+        "exclude_levels": [
+          "senior"
+        ]
+      },
+      "cands": [
+        {
+          "id": 68,
+          "title": "Software Engineer, Core Technology",
+          "company": "stripe",
+          "location": "Bangalore",
+          "rough_level": "mid",
+          "url": "https://stripe.com/jobs/search?gh_jid=7618977",
+          "matched_location": "Bangalore",
+          "similarity": 0.6877110004425049
+        },
+        {
+          "id": 194,
+          "title": "Forward Deployed Engineer, Industry Solutions",
+          "company": "mongodb",
+          "location": "Gurugram",
+          "rough_level": "mid",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8153125",
+          "matched_location": "Gurugram",
+          "similarity": 0.6688809592198766
+        },
+        {
+          "id": 61,
+          "title": "Software Engineer, Payin",
+          "company": "stripe",
+          "location": "Bengaluru",
+          "rough_level": "mid",
+          "url": "https://stripe.com/jobs/search?gh_jid=8185012",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6611868941076473
+        },
+        {
+          "id": 42,
+          "title": "Software Engineer, Delivery : Release",
+          "company": "gitlab",
+          "location": "Bangalore, India",
+          "rough_level": "mid",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6582010984420776
+        },
+        {
+          "id": 118,
+          "title": "Software Engineer, Security Platform",
+          "company": "coinbase",
+          "location": "Remote - India",
+          "rough_level": "mid",
+          "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
+          "matched_location": "Remote - India",
+          "similarity": 0.6549761891365051
+        },
+        {
+          "id": 206,
+          "title": "Technical Services Engineer (Weekend working)",
+          "company": "mongodb",
+          "location": "Bengaluru",
+          "rough_level": "mid",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8205430",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6537619829177856
+        },
+        {
+          "id": 67,
+          "title": "Software Engineer, New Grad",
+          "company": "stripe",
+          "location": "Bangalore",
+          "rough_level": "entry",
+          "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+          "matched_location": "Bangalore",
+          "similarity": 0.6526634693145752
+        },
+        {
+          "id": 55,
+          "title": "Software Engineer, Stripe Data Pipeline",
+          "company": "stripe",
+          "location": "Bangalore",
+          "rough_level": "mid",
+          "url": "https://stripe.com/jobs/search?gh_jid=8209970",
+          "matched_location": "Bangalore",
+          "similarity": 0.651989221572876
+        },
+        {
+          "id": 161,
+          "title": "SDE I",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "entry",
+          "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6503908828017382
+        },
+        {
+          "id": 47,
+          "title": "Enterprise Applications Developer, Enterprise AI",
+          "company": "gitlab",
+          "location": "Bangalore, India",
+          "rough_level": "mid",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6458503007888794
+        },
+        {
+          "id": 64,
+          "title": "Software Engineer, Financial Business Insights",
+          "company": "stripe",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://stripe.com/jobs/search?gh_jid=7543868",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6453315827052853
+        },
+        {
+          "id": 197,
+          "title": "Application engineer",
+          "company": "mongodb",
+          "location": "Bengaluru",
+          "rough_level": "mid",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8333589",
+          "matched_location": "Bengaluru",
+          "similarity": 0.645185610938931
+        },
+        {
+          "id": 198,
+          "title": "Technical Services Engineer",
+          "company": "mongodb",
+          "location": "Gurugram",
+          "rough_level": "mid",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650",
+          "matched_location": "Gurugram",
+          "similarity": 0.6391679048538208
+        },
+        {
+          "id": 203,
+          "title": "Technical Services Engineer",
+          "company": "mongodb",
+          "location": "Bengaluru",
+          "rough_level": "mid",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6364794590187407
+        },
+        {
+          "id": 170,
+          "title": "Associate Software Development Engineer (SDE) Intern",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "internship",
+          "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6320258598312234
+        }
+      ]
+    },
+    {
+      "id": "p14_technical_product",
+      "form": {
+        "wants_text": "I want to work on technical product development, product strategy or product management for developer-focused software. I enjoy understanding users and translating problems into features.",
+        "location": "Bengaluru",
+        "never_terms": [
+          "customer support",
+          "on-call"
+        ],
+        "exclude_levels": []
+      },
+      "cands": [
+        {
+          "id": 34,
+          "title": "Product Manager II",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/meesho/5dca8c71-9993-438f-ad51-da3c7f4be692",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.7375092726203586
+        },
+        {
+          "id": 33,
+          "title": "Product Manager I",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/meesho/1c0052a9-6664-4602-9aad-0e250d9c0980",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.7359512290925521
+        },
+        {
+          "id": 38,
+          "title": "Group Product Manager",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/meesho/d7924eb1-301e-4098-ab7b-f3a4c92c210a",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.7137765671677448
+        },
+        {
+          "id": 30,
+          "title": "Product Manager II - Voice AI",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.7037340192874096
+        },
+        {
+          "id": 31,
+          "title": "Senior Product Manager - Data & Analytics Platform",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/meesho/97ce9e5a-a8bb-446d-a8db-9078603b106f",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.6965801923447907
+        },
+        {
+          "id": 164,
+          "title": "Product Manager",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/hevodata/c665b22f-6336-4ec2-88d8-4165f51d5396",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.6819532120809919
+        },
+        {
+          "id": 26,
+          "title": "Product Manager II - Commerce (Kirana Club)",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/meesho/bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.6803825700397068
+        },
+        {
+          "id": 147,
+          "title": "Product Management – Risk Product",
+          "company": "paytm",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/paytm/d08cc291-90b4-47bb-8300-59cc2011b662",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.6794139135407958
+        },
+        {
+          "id": 149,
+          "title": "Product Management - Data Product | Experience : 5-8 yrs",
+          "company": "paytm",
+          "location": "Bengaluru, Karnataka",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/paytm/26a6a342-55db-4262-8e75-648bd8338fd0",
+          "matched_location": "Bengaluru, Karnataka",
+          "similarity": 0.6788449692037684
+        },
+        {
+          "id": 181,
+          "title": "Product Manager - Platform Engineering",
+          "company": "inmobi",
+          "location": "Bangalore",
+          "rough_level": "mid",
+          "url": "https://job-boards.greenhouse.io/inmobi/jobs/8420110",
+          "matched_location": "Bangalore",
+          "similarity": 0.675091882797834
+        },
+        {
+          "id": 1,
+          "title": "Product Research Specialist (W from Groww)",
+          "company": "groww",
+          "location": "Bengaluru-VTP, India",
+          "rough_level": "mid",
+          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/4714061101",
+          "matched_location": "Bengaluru-VTP, India",
+          "similarity": 0.6718148584531449
+        },
+        {
+          "id": 94,
+          "title": "Senior Product Designer",
+          "company": "okta",
+          "location": "Bengaluru",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979",
+          "matched_location": "Bengaluru",
+          "similarity": 0.6680182417636589
+        },
+        {
+          "id": 167,
+          "title": "Senior Product Designer",
+          "company": "hevodata",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/hevodata/3c22a84f-7eb6-4105-aa3b-7698322a98af",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6571403341633184
+        },
+        {
+          "id": 89,
+          "title": "Staff Product Designer ",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "senior",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351641",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6554618282478529
+        },
+        {
+          "id": 121,
+          "title": "Product Support Specialist (Bengaluru, India)",
+          "company": "figma",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://boards.greenhouse.io/figma/jobs/6223879004?gh_jid=6223879004",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.6532012418866531
+        }
+      ]
+    },
+    {
+      "id": "p15_generalist_tech",
+      "form": {
+        "wants_text": "I like technology and solving problems but I'm still figuring out whether I prefer backend, data or AI. Looking for something hands-on where I can learn.",
+        "location": "India",
+        "never_terms": [
+          "sales",
+          "people management"
+        ],
+        "exclude_levels": [
+          "senior"
+        ]
+      },
+      "cands": [
+        {
+          "id": 246,
+          "title": "Evergreen - AI Engineer, AI FDE",
+          "company": "databricks",
+          "location": "Mumbai, India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+          "matched_location": "Mumbai, India",
+          "similarity": 0.6218563318252563
+        },
+        {
+          "id": 79,
+          "title": "Machine Learning Engineer (L3)",
+          "company": "twilio",
+          "location": "Remote - India",
+          "rough_level": "mid",
+          "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+          "matched_location": "Remote - India",
+          "similarity": 0.5952134132385254
+        },
+        {
+          "id": 176,
+          "title": "Associate SDE",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "entry",
+          "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.5873197317123413
+        },
+        {
+          "id": 248,
+          "title": "Evergreen - AI Engineer, AI FDE",
+          "company": "databricks",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.5870982654632182
+        },
+        {
+          "id": 47,
+          "title": "Enterprise Applications Developer, Enterprise AI",
+          "company": "gitlab",
+          "location": "Bangalore, India",
+          "rough_level": "mid",
+          "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.5852837562561035
+        },
+        {
+          "id": 141,
+          "title": "Product Management - AI Payments",
+          "company": "paytm",
+          "location": "Noida, Uttar Pradesh",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/paytm/e09a1fc4-47e2-4c49-b17e-6993b958d6ef",
+          "matched_location": "Noida, Uttar Pradesh",
+          "similarity": 0.5841548442840576
+        },
+        {
+          "id": 166,
+          "title": "Solutions Engineer",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/hevodata/ee02ca24-94ec-415b-ab36-7dec4d62099b",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.5833193908143417
+        },
+        {
+          "id": 86,
+          "title": "Software Backend Architect",
+          "company": "okta",
+          "location": "Bengaluru, India",
+          "rough_level": "mid",
+          "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7233212",
+          "matched_location": "Bengaluru, India",
+          "similarity": 0.5822487722487
+        },
+        {
+          "id": 194,
+          "title": "Forward Deployed Engineer, Industry Solutions",
+          "company": "mongodb",
+          "location": "Gurugram",
+          "rough_level": "mid",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8153125",
+          "matched_location": "Gurugram",
+          "similarity": 0.5811074029739269
+        },
+        {
+          "id": 224,
+          "title": "Forward Deployed Engineer (FDE) ",
+          "company": "databricks",
+          "location": "Remote - India",
+          "rough_level": "mid",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+          "matched_location": "Remote - India",
+          "similarity": 0.5779254092022543
+        },
+        {
+          "id": 161,
+          "title": "SDE I",
+          "company": "hevodata",
+          "location": "Bangalore, India",
+          "rough_level": "entry",
+          "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
+          "matched_location": "Bangalore, India",
+          "similarity": 0.5726344756077076
+        },
+        {
+          "id": 51,
+          "title": "Systems Engineer, Tech Foundations (Jira cloud)",
+          "company": "airbnb",
+          "location": "Remote - Bangalore, India",
+          "rough_level": "mid",
+          "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
+          "matched_location": "Remote - Bangalore, India",
+          "similarity": 0.5693564414978027
+        },
+        {
+          "id": 30,
+          "title": "Product Manager II - Voice AI",
+          "company": "meesho",
+          "location": "Bangalore, Karnataka",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+          "matched_location": "Bangalore, Karnataka",
+          "similarity": 0.5653401276266509
+        },
+        {
+          "id": 19,
+          "title": "product design",
+          "company": "cred",
+          "location": "bengaluru",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8",
+          "matched_location": "bengaluru",
+          "similarity": 0.5629044771194458
+        },
+        {
+          "id": 118,
+          "title": "Software Engineer, Security Platform",
+          "company": "coinbase",
+          "location": "Remote - India",
+          "rough_level": "mid",
+          "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
+          "matched_location": "Remote - India",
+          "similarity": 0.5581424832344055
+        }
+      ]
+    },
+    {
+      "id": "p19_sre_reliability",
+      "form": {
+        "wants_text": "Site reliability or production engineering focused on monitoring, incident prevention, automation and system reliability. I prefer building improvements over being on call constantly.",
+        "location": "Hyderabad",
+        "never_terms": [
+          "on-call",
+          "customer support"
+        ],
+        "exclude_levels": []
+      },
+      "cands": [
+        {
+          "id": 74,
+          "title": "Staff Solutions Engineer",
+          "company": "mozilla",
+          "location": "Remote",
+          "rough_level": "senior",
+          "url": "https://job-boards.greenhouse.io/mozilla/jobs/8198112",
+          "matched_location": "Remote",
+          "similarity": 0.5824737548828125
+        },
+        {
+          "id": 60,
+          "title": "Integration Engineer, Metronome",
+          "company": "stripe",
+          "location": "Remote",
+          "rough_level": "mid",
+          "url": "https://stripe.com/jobs/search?gh_jid=8080454",
+          "matched_location": "Remote",
+          "similarity": 0.5795274627490374
+        },
+        {
+          "id": 65,
+          "title": "Integration Engineer (Metronome) ",
+          "company": "stripe",
+          "location": "Remote",
+          "rough_level": "mid",
+          "url": "https://stripe.com/jobs/search?gh_jid=8175647",
+          "matched_location": "Remote",
+          "similarity": 0.5794802904129028
+        },
+        {
+          "id": 75,
+          "title": "Staff Data Scientist, Firefox ",
+          "company": "mozilla",
+          "location": "Remote",
+          "rough_level": "senior",
+          "url": "https://job-boards.greenhouse.io/mozilla/jobs/8265662",
+          "matched_location": "Remote",
+          "similarity": 0.5699232137294793
+        },
+        {
+          "id": 8,
+          "title": "Senior Site Reliability Engineer",
+          "company": "zeta",
+          "location": "Hyderabad",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/zeta/6c5a8ebc-94b9-41f7-9a49-1659956343eb",
+          "matched_location": "Hyderabad",
+          "similarity": 0.5670475959777832
+        },
+        {
+          "id": 72,
+          "title": "Senior Solutions Engineer (DACH), Firefox Enterprise",
+          "company": "mozilla",
+          "location": "Remote",
+          "rough_level": "senior",
+          "url": "https://job-boards.greenhouse.io/mozilla/jobs/7921523",
+          "matched_location": "Remote",
+          "similarity": 0.5628003645777814
+        },
+        {
+          "id": 13,
+          "title": "Lead Site Reliability Engineer",
+          "company": "zeta",
+          "location": "Hyderabad/Bangalore",
+          "rough_level": "senior",
+          "url": "https://jobs.lever.co/zeta/803792f5-0e9c-45bc-82ce-c0a552ce0cf8",
+          "matched_location": "Hyderabad/Bangalore",
+          "similarity": 0.5602317452430725
+        },
+        {
+          "id": 73,
+          "title": "Staff Data Scientist, Ads",
+          "company": "mozilla",
+          "location": "Remote",
+          "rough_level": "senior",
+          "url": "https://job-boards.greenhouse.io/mozilla/jobs/7114644",
+          "matched_location": "Remote",
+          "similarity": 0.558643639087677
+        },
+        {
+          "id": 15,
+          "title": "Manager Site Reliability Engineer",
+          "company": "zeta",
+          "location": "Hyderabad",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/zeta/cac1b9e2-b9fd-4450-8d20-16d3c4f37a10",
+          "matched_location": "Hyderabad",
+          "similarity": 0.5510724782943726
+        },
+        {
+          "id": 53,
+          "title": "Senior Staff Data Scientist, Guest & Host",
+          "company": "airbnb",
+          "location": "Remote",
+          "rough_level": "senior",
+          "url": "https://careers.airbnb.com/positions/7107054?gh_jid=7107054",
+          "matched_location": "Remote",
+          "similarity": 0.5472707152366638
+        },
+        {
+          "id": 52,
+          "title": "Senior Data Scientist, Guest & Host",
+          "company": "airbnb",
+          "location": "Remote",
+          "rough_level": "senior",
+          "url": "https://careers.airbnb.com/positions/7662244?gh_jid=7662244",
+          "matched_location": "Remote",
+          "similarity": 0.5437775526179351
+        },
+        {
+          "id": 23,
+          "title": "Cluster Head - Security & Investigation",
+          "company": "meesho",
+          "location": "Hyderabad, Telangana",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/meesho/ccbd7b1c-35e5-4eee-a7cb-5704eed09897",
+          "matched_location": "Hyderabad, Telangana",
+          "similarity": 0.5376382149673582
+        },
+        {
+          "id": 2,
+          "title": "Manager Data Reliability Engineering",
+          "company": "zeta",
+          "location": "Hyderabad",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/zeta/32ea9654-98a8-445b-98ef-e6ada520d35a",
+          "matched_location": "Hyderabad",
+          "similarity": 0.5287465734036828
+        },
+        {
+          "id": 11,
+          "title": "Product Security Engineer II",
+          "company": "zeta",
+          "location": "Hyderabad",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/zeta/e21ca17d-7bf2-4781-94bb-bcfc8943aae0",
+          "matched_location": "Hyderabad",
+          "similarity": 0.5242420718525614
+        },
+        {
+          "id": 17,
+          "title": "Analyst II - SIEM/SecOps",
+          "company": "zeta",
+          "location": "Hyderabad",
+          "rough_level": "mid",
+          "url": "https://jobs.lever.co/zeta/38accd53-250f-4e8f-b635-261f31f78b65",
+          "matched_location": "Hyderabad",
+          "similarity": 0.5119031071662903
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,7 @@
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
@@ -13,6 +16,9 @@ GROQ_RPM = int(os.getenv("GROQ_RPM", "2"))  # token cap (8K/min) is the real lim
 
 MAX_THROTTLE_WAIT = float(os.getenv("MAX_THROTTLE_WAIT", "15"))
 
-
 GROQ_REASONING_EFFORT = os.getenv("GROQ_REASONING_EFFORT", "")  # "", low, medium, high
 RETRY_MAX_WAIT = float(os.getenv("RETRY_MAX_WAIT", "75"))
+
+# MATCH_PIPELINE = os.getenv("MATCH_PIPELINE", "snippet")  # snippet | cards
+MATCH_PIPELINE = os.getenv("MATCH_PIPELINE", "cards")  # snippet | cards
+CARDED_ONLY = os.getenv("CARDED_ONLY", "1") == "1"  # search only jobs that have a card

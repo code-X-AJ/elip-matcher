@@ -78,8 +78,34 @@ def test_endpoint_returns_429_when_busy() -> None:
 
 
 def test_endpoint_ok(monkeypatch) -> None:
-    monkeypatch.setattr(main, "run_match", lambda form: MatchResponse(
+    monkeypatch.setattr(main, "run_match", lambda form, pipeline=None: MatchResponse(
         mode="empty", candidates_considered=0, matches=[]))
     r = client.post("/match", json={"wants_text": "backend engineering role"})
     assert r.status_code == 200 and r.json()["mode"] == "empty"
-    
+
+
+def test_carded_only_adds_the_card_filter(monkeypatch) -> None:
+    from app import retrieval
+    seen = {}
+
+    class R:
+        def fetchall(self):
+            return []
+
+    class FakeConn:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def execute(self, sql, params):
+            seen["sql"], seen["params"] = sql, params
+            return R()
+
+    monkeypatch.setattr(retrieval, "get_connection", lambda: FakeConn())
+    monkeypatch.setattr(retrieval, "embed_query", lambda t: [0.0] * 384)
+    retrieval.search(retrieval.Profile(query_text="x"), carded_only=True)
+    assert "job_cards" in seen["sql"] and seen["params"]["pv"] >= 1
+    retrieval.search(retrieval.Profile(query_text="x"))
+    assert "job_cards" not in seen["sql"]

@@ -96,33 +96,27 @@ def fetch_descriptions(ids: list[int]) -> dict[int, str]:
         ).fetchall()
     return dict(rows)
 
-
-def _call(user: str) -> RerankOut:
-    """Call the model; on invalid structure retry once with the error attached."""
-    err = ""
-    for _ in range(2):
-        prompt = user if not err else (
-            f"{user}\n\nYour previous output was invalid ({err}). "
-            "Return valid JSON in the required shape."
-        )
-        data = llm.complete_json(SYSTEM, prompt)
-        try:
-            return RerankOut.model_validate(data)
-        except ValidationError as exc:
-            err = " ".join(str(exc).split())[:200]
-    raise RerankError(f"invalid rerank output after retry: {err}")
-
-
+def _call(user: str, label: str, use_cache: bool = True) -> RerankOut:
+    """Call the model. llm.py validates, retries once and caches only valid output."""
+    data = llm.complete_json(SYSTEM, user, validate=RerankOut.model_validate,
+                             label=label, use_cache=use_cache)
+    try:
+        return RerankOut.model_validate(data)
+    except ValidationError as exc:
+        raise RerankError(f"invalid rerank output: {str(exc)[:200]}") from exc
+    
+    
 def rerank(wants: str, cands: list[dict], descriptions: dict[int, str],
-           top_n: int = TOP_N) -> RerankResult:
+           top_n: int = TOP_N, label: str = "rerank", use_cache: bool = True,
+           snippet_chars: int = 700) -> RerankResult:
     """Rerank candidates (retrieval order) and return the full order and top matches."""
-    snippets = {c["id"]: build_snippet(descriptions[c["id"]])[0] for c in cands}
+    snippets = {c["id"]: build_snippet(descriptions[c["id"]], snippet_chars)[0] for c in cands}
     jobs = [{"id": c["id"], "title": c["title"], "company": c["company"],
              "level_hint": c["rough_level"], "snippet": snippets[c["id"]]}
             for c in cands]
     user = json.dumps({"candidate_wants": wants, "jobs": jobs}, ensure_ascii=False)
 
-    out = _call(user)
+    out = _call(user, label, use_cache)
     order, repaired = clean_ranking(out.ranking, [c["id"] for c in cands])
     by_id = {t.id: t for t in out.top}
 

@@ -1,6 +1,9 @@
 const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
 const TIMEOUT_MS = 90000;
 
+const PIPE = import.meta.env.VITE_PIPELINE || ""
+const MATCH_URL = `${API_URL}/match${PIPE ? `?pipeline=${PIPE}` : ""}`;
+
 export class ApiError extends Error {
   constructor(kind, message) {
     super(message);

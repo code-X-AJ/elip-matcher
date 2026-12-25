@@ -69,3 +69,5 @@ class MatchResponse(BaseModel):
     candidates_considered: int
     matches: list[MatchItem]
     extras: list[MatchItem] = Field(default_factory=list)
+    pipeline: Literal["snippet", "cards"] = "snippet"
+    tokens: int | None = None

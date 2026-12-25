@@ -13,14 +13,18 @@ function ExtraRow({ job, rank }) {
       >
         <span className="w-6 font-serif text-sm text-muted">{rank}</span>
         <span className="min-w-0 flex-1">
-          <span className="block truncate font-serif text-[16px] text-ink">{job.title}</span>
+          <span className="block truncate font-serif text-[16px] text-ink">
+            {job.title}
+          </span>
           <span className="block truncate text-sm text-muted">
             <span className="capitalize">{job.company}</span>
             {job.location ? ` · ${job.location}` : ""}
           </span>
         </span>
         {job.similarity != null && (
-          <span className="hidden text-xs text-muted sm:block">similarity {job.similarity.toFixed(2)}</span>
+          <span className="hidden text-xs text-muted sm:block">
+            similarity {job.similarity.toFixed(2)}
+          </span>
         )}
         <ArrowUpRight className="shrink-0 text-muted" />
       </a>
@@ -37,7 +41,9 @@ export default function Results({ profile, result, onReset }) {
     <main className="mx-auto w-full max-w-3xl flex-1 px-5 pb-20 pt-12">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="text-xs uppercase tracking-[0.14em] text-accent">Your matches</p>
+          <p className="text-xs uppercase tracking-[0.14em] text-accent">
+            Your matches
+          </p>
           <h1 className="mt-2 font-serif text-[34px] leading-tight tracking-tight">
             {isEmpty ? "No matches found" : "Top 5 for you"}
           </h1>
@@ -55,24 +61,38 @@ export default function Results({ profile, result, onReset }) {
 
       {!isEmpty && result.mode === "llm" && (
         <p className="mt-6 text-sm text-muted">
-          Looked at the {result.candidates_considered} closest postings after your filters, then
-          had an AI read and rank them.
+          Looked at the {result.candidates_considered} closest postings after
+          your filters, then had an AI read and rank them.
+          
+          {result.tokens != null && (
+            <p className="mt-1 text-xs text-muted">
+              Pipeline: {result.pipeline} · {result.tokens.toLocaleString()}{" "}
+              tokens for this search
+              {result.tokens === 0 ? " (served from cache)" : ""}
+            </p>
+          )}
+          
         </p>
       )}
 
       {result.mode === "fallback" && (
-        <div role="note" className="mt-6 flex gap-2.5 rounded-lg bg-warn-soft px-4 py-3 text-sm text-warn">
+        <div
+          role="note"
+          className="mt-6 flex gap-2.5 rounded-lg bg-warn-soft px-4 py-3 text-sm text-warn"
+        >
           <Warn className="mt-0.5 shrink-0" />
           <span>
-            AI ranking is unavailable right now. These are the closest postings by text
-            similarity, without scores or explanations.
+            AI ranking is unavailable right now. These are the closest postings
+            by text similarity, without scores or explanations.
           </span>
         </div>
       )}
 
       {isEmpty ? (
         <div className="mt-10 rounded-2xl border border-line bg-card p-8 text-center">
-          <p className="font-serif text-xl">Nothing in the dataset fits those filters.</p>
+          <p className="font-serif text-xl">
+            Nothing in the dataset fits those filters.
+          </p>
           <p className="mt-2 text-sm text-muted">
             Try a broader location, or remove a word you asked me to leave out.
           </p>
@@ -95,15 +115,20 @@ export default function Results({ profile, result, onReset }) {
           </p>
           <ul className="mt-4 divide-y divide-line overflow-hidden rounded-2xl border border-line bg-card">
             {extras.map((job, i) => (
-              <ExtraRow key={job.job_id} job={job} rank={matches.length + i + 1} />
+              <ExtraRow
+                key={job.job_id}
+                job={job}
+                rank={matches.length + i + 1}
+              />
             ))}
           </ul>
         </section>
       )}
 
       <p className="mt-14 border-t border-line pt-6 text-xs leading-relaxed text-muted">
-        Prototype built on a small sample of public job postings. The AI ranking has not been
-        benchmarked against plain embedding search, and job levels are estimated from titles.
+        Prototype built on a small sample of public job postings. The AI ranking
+        has not been benchmarked against plain embedding search, and job levels
+        are estimated from titles.
       </p>
     </main>
   );
